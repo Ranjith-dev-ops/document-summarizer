@@ -5,7 +5,7 @@
 import groq
 
 from config import GROQ_API_KEY
-client = groq.Groq(api_key=config.GROQ_API_KEY)
+client = groq.Groq(api_key=GROQ_API_KEY)
 
 def read_document(filepath):
     try:
