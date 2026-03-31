@@ -1,0 +1,10 @@
+Artificial Intelligence is transforming the world rapidly.
+Machine learning allows computers to learn from data without
+being explicitly programmed. Deep learning uses neural networks
+with many layers to solve complex problems like image recognition
+and natural language processing. Large Language Models like GPT
+and Claude are trained on massive amounts of text data and can
+understand and generate human language. These models are being
+used in chatbots, document summarization, code generation and
+many other applications. The future of AI looks very promising
+with new breakthroughs happening every day.
