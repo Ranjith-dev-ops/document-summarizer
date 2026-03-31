@@ -2,10 +2,10 @@
 
 
 
-from groq import Groq
-import os
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
-client = Groq(api_key=GROQ_API_KEY)
+import groq
+
+from config import GROQ_API_KEY
+client = groq.Groq(api_key=config.GROQ_API_KEY)
 
 def read_document(filepath):
     try:
